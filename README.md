@@ -128,6 +128,7 @@ A curated list of tools, libraries, and resources for working with SVG, vector g
 - **[VectoSolve Laser Mode](https://vectosolve.com/convert/image-to-laser-svg)** — Generate laser-ready SVGs with optimized paths.
 - [LightBurn](https://lightburnsoftware.com/) — Laser cutter layout, editing, and control software.
 - [LaserGRBL](https://lasergrbl.com/) — Free laser engraving software for GRBL controllers.
+- [SVG Import Scale Review](https://kit.chcbz.net/tools/svg-import-scale-review/) — Compare an SVG's declared viewport in millimetres with its measured size in the destination app.
 
 ### Embroidery
 - **[VectoSolve Embroidery Converter](https://vectosolve.com/convert/image-to-embroidery)** — Convert images to embroidery-ready formats (PES, DST, JEF).
