@@ -125,6 +125,7 @@ A curated list of tools, libraries, and resources for working with SVG, vector g
 - [Sure Cuts A Lot](https://surecutsalot.com/) — Third-party cutting machine software.
 
 ### Laser Cutting
+- [CutReady](https://cutready.site/) — Traces PNG or JPG artwork locally into layered SVG or DXF for laser cutting, with free core exports and optional paid AI cleanup.
 - **[VectoSolve Laser Mode](https://vectosolve.com/convert/image-to-laser-svg)** — Generate laser-ready SVGs with optimized paths.
 - [LightBurn](https://lightburnsoftware.com/) — Laser cutter layout, editing, and control software.
 - [LaserGRBL](https://lasergrbl.com/) — Free laser engraving software for GRBL controllers.
