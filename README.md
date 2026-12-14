@@ -20,6 +20,7 @@ A curated list of tools, libraries, and resources for working with SVG, vector g
 ## Image to Vector Conversion
 
 - **[VectoSolve](https://vectosolve.com)** — AI-powered image to SVG converter with 8 style modes (standard, HD, Cricut, laser, embroidery, stencil, coloring, stamp). API, SDK, MCP server, browser extensions, and 29K+ free SVG marketplace.
+- [PicToSVG.io](https://www.pictosvg.io/) — Online tool that converts PNG, JPG, and WebP images to SVG with background removal and color layers.
 - [Potrace](http://potrace.sourceforge.net/) — Open-source bitmap tracing engine. CLI tool that converts bitmaps to scalable vector graphics. Powers many other tools.
 - [AutoTrace](https://github.com/autotrace/autotrace) — Open-source bitmap to vector converter. Supports multiple output formats.
 - [SVGcode](https://svgco.de/) — Browser-based PWA that converts raster images to SVG using the Potrace algorithm. Free and open-source.
