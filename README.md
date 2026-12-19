@@ -91,6 +91,7 @@ A curated list of tools, libraries, and resources for working with SVG, vector g
 - [Convertio](https://convertio.co/) — Online converter for vector and raster formats.
 - [svg2dxf](https://github.com/nicholasgasior/svg2dxf) — Command-line SVG to DXF converter.
 - [Embroidermodder](https://www.embroidermodder.org/) — Open-source machine embroidery editor and converter.
+- [UMD SVG to PNG Converter](https://umd.designoasisco.com/tools/svg-to-png) — Free browser converter that turns SVG files into PNG locally, with no uploads or accounts.
 
 ## Background Removal
 
