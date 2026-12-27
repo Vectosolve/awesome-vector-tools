@@ -131,6 +131,7 @@ A curated list of tools, libraries, and resources for working with SVG, vector g
 
 ### Embroidery
 - **[VectoSolve Embroidery Converter](https://vectosolve.com/convert/image-to-embroidery)** — Convert images to embroidery-ready formats (PES, DST, JEF).
+- [ImageToPES](https://imagetopes.com) — Browser-based SVG/PNG/JPG to machine embroidery digitizer (PES, DST, JEF, EXP, VP3) with free 3D stitch preview and online PES/DST viewer.
 - [Ink/Stitch](https://inkstitch.org/) — Open-source embroidery extension for Inkscape.
 - [Embird](https://www.embird.net/) — Embroidery software suite.
 
